@@ -93,7 +93,7 @@ namespace SSC
 
 					if (ClosestReminder.UTCTime < DateTime.UtcNow)
 					{
-						ToastNotificationHelper.DisplayNotification("", ClosestReminder.Notification_Content, Windows.UI.Notifications.ToastTemplateType.ToastImageAndText01);
+						//ToastNotificationHelper.DisplayNotification("", ClosestReminder.Notification_Content, Windows.UI.Notifications.ToastTemplateType.ToastImageAndText01);
 
 						MainForm.Instance.UpdateReminderIcon();
 						ClosestReminder.Notified = true;

@@ -137,11 +137,11 @@ namespace SSC.DataStorage
 				if (UserDB[redeem.user_id] + TimeSpan.FromSeconds(m_Delay) < DateTime.Now)
 				{
 					SoundEntry bestMatch = null;
-					int bestMatchValue = 0;
+					double bestMatchValue = 0;
 
 					foreach (var entry in UniversalRewards)
 					{
-						int match = Fuzz.PartialRatio(redeem.user_input, entry.Key, Raffinert.FuzzySharp.PreProcess.PreprocessMode.Full);
+						double match = Fuzz.PartialRatio(redeem.user_input, entry.Key);
 						if (match > bestMatchValue)
 						{
 							bestMatchValue = match;

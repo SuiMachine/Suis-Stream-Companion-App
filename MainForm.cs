@@ -6,7 +6,6 @@ using System.ComponentModel;
 using SSC.AI_Integration;
 using System.IO;
 using SSC.OtherForms;
-using Whisper.net;
 using OBSWebsocketDotNet.Communication;
 using SSC.DataStorage;
 using SSC.Forms.VideoRewardsDBEditor;
@@ -380,10 +379,6 @@ namespace SSC
 			{
 				NotesForm.Instance.Focus();
 			}
-		}
-
-		internal void ProcessSpeechInput(SegmentData segment)
-		{
 		}
 
 		private void videoPlayerOBSToolStripMenuItem_Click(object sender, EventArgs e)

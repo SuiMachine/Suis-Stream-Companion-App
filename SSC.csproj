@@ -1,6 +1,6 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net8.0-windows10.0.26100.0</TargetFramework>
+    <TargetFramework>net8.0-windows10.0.17763.0</TargetFramework>
     <OutputType>WinExe</OutputType>
     <AssemblyName>SuisStreamCompanion</AssemblyName>
     <UseWindowsForms>true</UseWindowsForms>
@@ -8,6 +8,7 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationIcon>sound_player_icon_bundled.ico</ApplicationIcon>
     <PlatformTarget>x64</PlatformTarget>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
     <OutputPath>Debug\</OutputPath>
@@ -16,9 +17,7 @@
     <OutputPath>Release\</OutputPath>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="KokoroSharp.CPU" Version="0.6.7" />
     <PackageReference Include="MarkdownSharp" Version="2.0.5" />
-    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
     <PackageReference Include="NAudio" Version="2.3.0" />
     <PackageReference Include="NAudio.Asio" Version="2.3.0" />
     <PackageReference Include="NAudio.Core" Version="2.3.0" />
@@ -29,11 +28,7 @@
     <PackageReference Include="NAudio.WinMM" Version="2.3.0" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageReference Include="NVorbis" Version="0.10.5" />
-    <PackageReference Include="Raffinert.FuzzySharp" Version="4.0.1" />
-    <PackageReference Include="System.ComponentModel.Annotations" Version="5.0.0" />
-    <PackageReference Include="System.Runtime.CompilerServices.Unsafe" Version="6.1.2" />
-    <PackageReference Include="System.Security.AccessControl" Version="6.0.1" />
-    <PackageReference Include="Whisper.net.AllRuntimes" Version="1.9.1-preview1" />
+    <PackageReference Include="Raffinert.FuzzySharp" Version="7.0.1" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="sound_player_icon_bundled.ico" />

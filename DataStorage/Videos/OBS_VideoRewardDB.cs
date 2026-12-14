@@ -157,11 +157,11 @@ namespace SSC.DataStorage.Videos
 								}*/
 
 
-				int closestMatchRatio = 0;
+				double closestMatchRatio = 0;
 				OBS_VideoReward closestMatch = null;
 				foreach (var reward in VideoRewardsDictionary)
 				{
-					int ratio = Fuzz.Ratio(reward.Key, redeem.user_input);
+					double ratio = Fuzz.Ratio(reward.Key, redeem.user_input);
 					if (ratio > closestMatchRatio)
 					{
 						closestMatch = reward.Value;

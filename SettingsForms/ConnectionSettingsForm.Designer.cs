@@ -34,17 +34,17 @@
 			button1 = new System.Windows.Forms.Button();
 			CB_ShowBotAuth = new System.Windows.Forms.CheckBox();
 			B_GetLoginData = new System.Windows.Forms.Button();
+			tableLayoutPanel8 = new System.Windows.Forms.TableLayoutPanel();
+			label3 = new System.Windows.Forms.Label();
+			TB_UserAuth = new System.Windows.Forms.TextBox();
+			label8 = new System.Windows.Forms.Label();
+			TB_BotAuth = new System.Windows.Forms.TextBox();
 			tableLayoutPanel6 = new System.Windows.Forms.TableLayoutPanel();
 			label6 = new System.Windows.Forms.Label();
 			label4 = new System.Windows.Forms.Label();
 			Num_PortUsed = new System.Windows.Forms.NumericUpDown();
 			CB_Websocket = new System.Windows.Forms.CheckBox();
 			CB_DebugMode = new System.Windows.Forms.CheckBox();
-			tableLayoutPanel8 = new System.Windows.Forms.TableLayoutPanel();
-			label3 = new System.Windows.Forms.Label();
-			TB_UserAuth = new System.Windows.Forms.TextBox();
-			label8 = new System.Windows.Forms.Label();
-			TB_BotAuth = new System.Windows.Forms.TextBox();
 			groupBox1 = new System.Windows.Forms.GroupBox();
 			groupBox2 = new System.Windows.Forms.GroupBox();
 			B_Save = new System.Windows.Forms.Button();
@@ -59,9 +59,9 @@
 			TB_OBS_Password = new System.Windows.Forms.TextBox();
 			tableLayoutPanel3.SuspendLayout();
 			tableLayoutPanel9.SuspendLayout();
+			tableLayoutPanel8.SuspendLayout();
 			tableLayoutPanel6.SuspendLayout();
 			((System.ComponentModel.ISupportInitialize)Num_PortUsed).BeginInit();
-			tableLayoutPanel8.SuspendLayout();
 			groupBox1.SuspendLayout();
 			groupBox2.SuspendLayout();
 			tableLayoutPanel2.SuspendLayout();
@@ -158,6 +158,72 @@
 			B_GetLoginData.UseVisualStyleBackColor = true;
 			B_GetLoginData.Click += B_GetLoginData_Click;
 			// 
+			// tableLayoutPanel8
+			// 
+			tableLayoutPanel8.ColumnCount = 4;
+			tableLayoutPanel8.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 112F));
+			tableLayoutPanel8.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 56.79012F));
+			tableLayoutPanel8.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 98F));
+			tableLayoutPanel8.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 43.20988F));
+			tableLayoutPanel8.Controls.Add(label3, 0, 0);
+			tableLayoutPanel8.Controls.Add(TB_UserAuth, 1, 0);
+			tableLayoutPanel8.Controls.Add(label8, 2, 0);
+			tableLayoutPanel8.Controls.Add(TB_BotAuth, 3, 0);
+			tableLayoutPanel8.Dock = System.Windows.Forms.DockStyle.Fill;
+			tableLayoutPanel8.Location = new System.Drawing.Point(4, 3);
+			tableLayoutPanel8.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+			tableLayoutPanel8.Name = "tableLayoutPanel8";
+			tableLayoutPanel8.RowCount = 1;
+			tableLayoutPanel8.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+			tableLayoutPanel8.Size = new System.Drawing.Size(737, 35);
+			tableLayoutPanel8.TabIndex = 4;
+			// 
+			// label3
+			// 
+			label3.AutoSize = true;
+			label3.Dock = System.Windows.Forms.DockStyle.Fill;
+			label3.Location = new System.Drawing.Point(4, 0);
+			label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+			label3.Name = "label3";
+			label3.Size = new System.Drawing.Size(104, 35);
+			label3.TabIndex = 3;
+			label3.Text = "Owner auth:";
+			label3.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+			// 
+			// TB_UserAuth
+			// 
+			TB_UserAuth.Anchor = System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+			TB_UserAuth.Location = new System.Drawing.Point(116, 6);
+			TB_UserAuth.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+			TB_UserAuth.Name = "TB_UserAuth";
+			TB_UserAuth.Size = new System.Drawing.Size(291, 23);
+			TB_UserAuth.TabIndex = 6;
+			TB_UserAuth.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+			TB_UserAuth.UseSystemPasswordChar = true;
+			// 
+			// label8
+			// 
+			label8.AutoSize = true;
+			label8.Dock = System.Windows.Forms.DockStyle.Fill;
+			label8.Location = new System.Drawing.Point(415, 0);
+			label8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+			label8.Name = "label8";
+			label8.Size = new System.Drawing.Size(90, 35);
+			label8.TabIndex = 20;
+			label8.Text = "Bot auth:";
+			label8.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+			// 
+			// TB_BotAuth
+			// 
+			TB_BotAuth.Anchor = System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+			TB_BotAuth.Location = new System.Drawing.Point(513, 6);
+			TB_BotAuth.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+			TB_BotAuth.Name = "TB_BotAuth";
+			TB_BotAuth.Size = new System.Drawing.Size(220, 23);
+			TB_BotAuth.TabIndex = 21;
+			TB_BotAuth.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+			TB_BotAuth.UseSystemPasswordChar = true;
+			// 
 			// tableLayoutPanel6
 			// 
 			tableLayoutPanel6.ColumnCount = 5;
@@ -240,72 +306,6 @@
 			CB_DebugMode.TabIndex = 12;
 			CB_DebugMode.Text = "Debug mode";
 			CB_DebugMode.UseVisualStyleBackColor = true;
-			// 
-			// tableLayoutPanel8
-			// 
-			tableLayoutPanel8.ColumnCount = 4;
-			tableLayoutPanel8.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 112F));
-			tableLayoutPanel8.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 56.79012F));
-			tableLayoutPanel8.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 98F));
-			tableLayoutPanel8.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 43.20988F));
-			tableLayoutPanel8.Controls.Add(label3, 0, 0);
-			tableLayoutPanel8.Controls.Add(TB_UserAuth, 1, 0);
-			tableLayoutPanel8.Controls.Add(label8, 2, 0);
-			tableLayoutPanel8.Controls.Add(TB_BotAuth, 3, 0);
-			tableLayoutPanel8.Dock = System.Windows.Forms.DockStyle.Fill;
-			tableLayoutPanel8.Location = new System.Drawing.Point(4, 3);
-			tableLayoutPanel8.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-			tableLayoutPanel8.Name = "tableLayoutPanel8";
-			tableLayoutPanel8.RowCount = 1;
-			tableLayoutPanel8.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-			tableLayoutPanel8.Size = new System.Drawing.Size(737, 35);
-			tableLayoutPanel8.TabIndex = 4;
-			// 
-			// label3
-			// 
-			label3.AutoSize = true;
-			label3.Dock = System.Windows.Forms.DockStyle.Fill;
-			label3.Location = new System.Drawing.Point(4, 0);
-			label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-			label3.Name = "label3";
-			label3.Size = new System.Drawing.Size(104, 35);
-			label3.TabIndex = 3;
-			label3.Text = "Owner auth:";
-			label3.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-			// 
-			// TB_UserAuth
-			// 
-			TB_UserAuth.Anchor = System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
-			TB_UserAuth.Location = new System.Drawing.Point(116, 6);
-			TB_UserAuth.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-			TB_UserAuth.Name = "TB_UserAuth";
-			TB_UserAuth.Size = new System.Drawing.Size(291, 23);
-			TB_UserAuth.TabIndex = 6;
-			TB_UserAuth.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-			TB_UserAuth.UseSystemPasswordChar = true;
-			// 
-			// label8
-			// 
-			label8.AutoSize = true;
-			label8.Dock = System.Windows.Forms.DockStyle.Fill;
-			label8.Location = new System.Drawing.Point(415, 0);
-			label8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-			label8.Name = "label8";
-			label8.Size = new System.Drawing.Size(90, 35);
-			label8.TabIndex = 20;
-			label8.Text = "Bot auth:";
-			label8.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-			// 
-			// TB_BotAuth
-			// 
-			TB_BotAuth.Anchor = System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
-			TB_BotAuth.Location = new System.Drawing.Point(513, 6);
-			TB_BotAuth.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-			TB_BotAuth.Name = "TB_BotAuth";
-			TB_BotAuth.Size = new System.Drawing.Size(220, 23);
-			TB_BotAuth.TabIndex = 21;
-			TB_BotAuth.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-			TB_BotAuth.UseSystemPasswordChar = true;
 			// 
 			// groupBox1
 			// 
@@ -453,6 +453,7 @@
 			TB_OBS_Password.Name = "TB_OBS_Password";
 			TB_OBS_Password.Size = new System.Drawing.Size(308, 23);
 			TB_OBS_Password.TabIndex = 3;
+			TB_OBS_Password.UseSystemPasswordChar = true;
 			// 
 			// ConnectionSettingsForm
 			// 
@@ -470,11 +471,11 @@
 			tableLayoutPanel3.ResumeLayout(false);
 			tableLayoutPanel9.ResumeLayout(false);
 			tableLayoutPanel9.PerformLayout();
+			tableLayoutPanel8.ResumeLayout(false);
+			tableLayoutPanel8.PerformLayout();
 			tableLayoutPanel6.ResumeLayout(false);
 			tableLayoutPanel6.PerformLayout();
 			((System.ComponentModel.ISupportInitialize)Num_PortUsed).EndInit();
-			tableLayoutPanel8.ResumeLayout(false);
-			tableLayoutPanel8.PerformLayout();
 			groupBox1.ResumeLayout(false);
 			groupBox2.ResumeLayout(false);
 			tableLayoutPanel2.ResumeLayout(false);

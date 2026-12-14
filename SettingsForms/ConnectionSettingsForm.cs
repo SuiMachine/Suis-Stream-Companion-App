@@ -82,7 +82,7 @@ namespace SSC.SettingsForms
 			this.RunWebsocket = settings.RunWebSocketsServer;
 
 			this.OBS_Address = settings.OBS_Address;
-			this.OBS_Password = settings.OBS_Password;
+			this.OBS_Password = settings.OBS_Password;			
 		}
 
 		private void B_Save_Click(object sender, EventArgs e)

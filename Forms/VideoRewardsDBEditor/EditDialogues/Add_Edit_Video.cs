@@ -4,11 +4,13 @@ using SSC.Forms.SoundDatabaseEditor;
 using System;
 using System.Linq;
 using System.Windows.Forms;
+using System.ComponentModel;
 
 namespace SSC.Forms.VideoRewardsDBEditor
 {
 	public partial class Add_Edit_Video : Form
 	{
+		[DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
 		public OBS_VideoReward ReturnReward { get; internal set; }
 
 		public Add_Edit_Video()
